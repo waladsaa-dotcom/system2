@@ -1,4 +1,4 @@
-const CACHE = 'system2-shell-v1';
+const CACHE = 'system2-shell-v2';
 const ASSETS = [
     './', './index.html', './app.js', './style.css', './manifest.webmanifest',
     './icons/icon-192.png', './icons/icon-512.png', './icons/icon-maskable-512.png', './icons/apple-touch-icon.png',
